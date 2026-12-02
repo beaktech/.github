@@ -2,9 +2,9 @@
 
 # Beak Tech
 
-Beak Tech is a not-for-profit Community Interest Company in the Lake District. We listen to wildlife on UK nature sites and rewilding estates, and turn what we hear into something visitors can see and funders can trust.
+Beak Tech is a not-for-profit Community Interest Company in the Lake District. We listen to wildlife on UK nature sites and rewilding estates, and turn what we hear into something visitors can understand and learn from.
 
-Our bird monitors run BirdNET on a Raspberry Pi, naming the birds they hear around the clock. What they record goes to iPads and big screens for visitors, and into a long-term record for the people who look after the land.
+Our bird monitors run continuously using BirdNET on a Raspberry Pi. The data recorded gets transformed to be shown on iPads and big screens for visitors, and a long-term record is stored for those who look after the land.
 
 ## Open-source tools
 
@@ -24,4 +24,4 @@ Our monitors depend on [BirdNET](https://birdnet.cornell.edu/), the species iden
 
 ## Get in touch
 
-[beaktech.org](https://beaktech.org) · [Field notes](https://beaktech.org/blog) · [hello@beaktech.org](mailto:hello@beaktech.org) · [Bluesky](https://bsky.app/profile/beaktech.bsky.social)
+[beaktech.org](https://beaktech.org) · [Field notes](https://beaktech.org/blog) · [hello@beaktech.org](mailto:hello@beaktech.org) · [Bluesky](https://bsky.app/profile/beaktech.bsky.social) · [Instagram](https://www.instagram.com/beak_tech)
